@@ -24,3 +24,22 @@ venv/
 # VS Code & workspace files
 .vscode/
 *.code-workspace
+
+# Local databases & logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Tool caches & OS files
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.DS_Store
+
+# ML / fine-tuning checkpoints & tracking
+*.safetensors
+*.bin
+*.pt
+*.pth
+wandb/

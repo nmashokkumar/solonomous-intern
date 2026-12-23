@@ -6,7 +6,7 @@ with Session(engine) as session:
 
     customer = Customer(
         name = "Ashok Kumar",
-        email = "nashokkumar1402@gmail.com"
+        email = "nashokkumar1402@gmail.com" 
     )
 
     session.add(customer)   
