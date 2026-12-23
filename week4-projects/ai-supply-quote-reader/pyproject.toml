@@ -1,0 +1,23 @@
+[project]
+name = "ai-supply-quote-reader"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "nmashokkumar", email = "nmashokkumar920@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "dotenv>=0.9.9",
+    "openai>=3.76.1",
+    "psycopg2-binary>=2.9.13",
+    "pydantic>=2.14.4",
+    "sqlalchemy>=2.1.10",
+]
+
+[project.scripts]
+ai-supply-quote-reader = "ai_supply_quote_reader:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"

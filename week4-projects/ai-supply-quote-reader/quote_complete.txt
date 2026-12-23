@@ -1,0 +1,14 @@
+SUPPLIER QUOTATION
+
+Supplier: ABC Building Materials
+Quotation No: QT-2026-001
+Date: 23-12-2026
+Customer: Prime Builders
+
+Material       Quantity   Unit    Unit Price (INR)
+Cement OPC 53  50         Bags    380
+TMT Steel 12mm 100        kg      65
+Concrete Sand  5          Tonnes  1800
+
+Delivery: Within 3 days
+Payment Terms: Within 30 days
